@@ -40,7 +40,7 @@ Report issues at: [GitHub Minitaur Issues](https://github.com/viablecloud/minita
 * "Architecture as Code" means translating a complete cloud architecture into a deployable codebase. Infrastructure code should reflect your architectural design.
 * Minitaur implements this by expressing a full cloud design through "Infrastructure as Code" using Terraform, as pictured in the following enterprise architecture diagram:
 
-![image](https://github.com/user-attachments/assets/e985b4b3-72a6-4b16-bf03-6be015734c2e)
+![image](https://github.com/user-attachments/assets/e918a329-2000-4ecd-b65f-b94e7e3d2de2)
 
 **Description:**
 
@@ -101,7 +101,7 @@ Minitaur's Terraform code base deploys these components to Azure:
 
 ## 6. High-Level Cloud Deployment Workflow
 
-[Workflow Diagram]
+![image](https://github.com/user-attachments/assets/1418c4dc-e329-4cba-9c6e-2f4f86c8cd04)
 
 **A brief summary of the workflow:**
 
@@ -124,7 +124,9 @@ Minitaur's Terraform code base deploys these components to Azure:
 
 * This basically boils down to using at most three Jenkins pipelines to a) initialise, b) test and c) deploy the codebase in the most reliable way possible:
 
-![image](https://github.com/user-attachments/assets/486d3314-995f-48f0-a005-125f3fae780f)
+![image](https://github.com/user-attachments/assets/f2dc46ff-53ff-4a93-baeb-56afc74dc1e8)
+
+(Some additional utility pipelines are included to help manage the infrastructure)
 
 **Customising the Code Base to your Needs**
 
