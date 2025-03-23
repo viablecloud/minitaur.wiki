@@ -7,7 +7,8 @@
 * It deploys a cloud foundation environment to a single subscription at a time to support Microsoft's Free Startup Credits option.
 * It delivers a comprehensive cloud environment to securely host applications, coupled with a tested CI/CD tool for deployment.
 
-![image](https://github.com/user-attachments/assets/c83b4385-333f-4558-a728-14ffe2dfbc87)
+![image](https://github.com/user-attachments/assets/0a41486e-44a0-4a0a-87c4-5d56c4e9c183)
+
 
 ## 1. Overview
 
