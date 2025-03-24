@@ -9,6 +9,16 @@
 
 ![image](https://github.com/user-attachments/assets/0a41486e-44a0-4a0a-87c4-5d56c4e9c183)
 
+**Description**
+
+1. A "hub" VNET provides hosting for cloud VMs for application or utilities (e.g jumphosts)
+1. A "spoke" VNET hosts a Kubernetes cluster, shared Storage for pods, Azure keyvault for secrets management
+1. A separate secure storage account reachable to applications in the "hub" VNET and another dedicated to the containerised applications
+1. An application gateway attached to the hub VNET provides inbound internet access to applications running on Cloud VMs in the hub VNET.
+1. The same application gateway can also provide controlled internet access to pods running on the AKS Cluster in the "spoke" VNET.
+1. A second application gateway is used as an ingress controller for the AKS cluster. It may be used directly (less secure) or disabled in favour of an alternative ingress (recommended).
+1. An Azure Bastion Service provides secure access to Cloud VMs
+1. An Azure Container Registry for your custom docker images and ci/cd artifacts
 
 ## 1. Overview
 
@@ -44,12 +54,18 @@ Report issues at: [GitHub Minitaur Issues](https://github.com/viablecloud/minita
 
 **Description:**
 
+**Network Tier**:
 1. A "hub" VNET is hosting Cloud VMs for application or utilities (e.g jumphosts)
 1. A "spoke" VNET hosts a Kubernetes cluster, Storage, Azure keyvault
-1. A storage account reachable to applications in the "hub" VNET
 1. An application gateway attached to the hub VNET provides inbound internet access to applications running on Cloud VMs in the hub VNET.
 1. The same application gateway can also provide controlled internet access to pods running on the AKS Cluster in the "spoke" VNET.
 1. A second application gateway is used as an ingress controller for the AKS cluster. It may be used directly (less secure) or disabled in favour of an alternative ingress (recommended).
+
+**Storage Tier**:
+1. A storage account reachable to VM-based applications in the "hub" VNET
+1. A storage account reachable to Kubernetes based applications in the spoke VNET
+
+**Management Tier**:
 1. An Azure Bastion Service provides secure access to Cloud VMs
 
 ## 4. What's Included?
