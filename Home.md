@@ -68,6 +68,13 @@ Report issues at: [GitHub Minitaur Issues](https://github.com/viablecloud/minita
 **Management Tier**:
 1. An Azure Bastion Service provides secure access to Cloud VMs
 
+**Compute Tier**
+* A Managed Kubernetes Cluster (AKS), integrated with ingress, storage, networking and application gateway
+* Optional cloud VMs
+
+**Management Tier**
+* An Azure Bastion service providing access via the Azure Cloud Portal to individual cloud VMs in both VNETs.
+
 ## 4. What's Included?
 
 Minitaur's Terraform code base deploys these components to Azure:
