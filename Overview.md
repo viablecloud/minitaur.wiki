@@ -107,6 +107,10 @@ Minitaur's Terraform code base deploys these components to Azure:
 9. **Azure Bastion: Secure Bastion Access to Cloud:**
 * Azure Bastion is deployed to allow secure access via the Azure portal to Cloud VMs. This avoids risky access via SSH directly over the public internet.
 
+## 5. How to Deploy? The Minitaur Deployment Model
+
+A containerised Jenkins deployer is used to build the Azure architecture. The key decision you have to make is whether to run it from a local computer (e.g your home/corporate laptop) or an informal "bootstrap" cloud environment you've pre-built.
+
 ## 5. Using the Cloud Environment
 
 * Once deployed, the architecture allows for application deployment using your usual DevOps tools (CI/CD etc) and according to your in-house defined cloud operating procedures. Regardless, you now have a solid cloud foundation to build further onto.
