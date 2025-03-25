@@ -288,6 +288,8 @@ Once you've established this "known good" starting point for getting your applic
 
 ### Explanation
 
+* Granular Permissions for your token are not sufficient for git to checkout both the data in the repository and the metadata required.
+
 ### Solution
 
 * you need to ensure the token you're using for github access has permissions to list and write metadata in the github repo:
