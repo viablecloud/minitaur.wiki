@@ -271,3 +271,22 @@ Once you've established this "known good" starting point for getting your applic
 1. **Cloud Cost Optimization**: Implement automated FinOps to ensure cloud costs are continuously optimised
 1. **Self-Service/Developer Experience**: Implement self-service cloud resource provisioning for your application teams
 1. **Enterprise Scaling**: Implement Multi-Tenant, Multi-Subscription Landing zones to support multiple business organisations and business department
+
+# Troubleshooting Common Errors
+
+* No technological system in existence today operates flawlessly without errors in perpetuity. Minitaur is no exception.
+* However, the variety, complexity and impact of failures can be reduced by keeping careful track of common errors and their solutions.
+* This section provides an ongoing catalog of common pipeline failures and ways to resolve them.
+
+## Issue 0001
+
+### Problem
+### Explanation
+### Solution
+
+## Issue 0002
+
+### Problem
+### Explanation
+### Solution
+
