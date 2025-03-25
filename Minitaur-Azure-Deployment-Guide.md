@@ -278,11 +278,22 @@ Once you've established this "known good" starting point for getting your applic
 * However, the variety, complexity and impact of failures can be reduced by keeping careful track of common errors and their solutions.
 * This section provides an ongoing catalog of common pipeline failures and ways to resolve them.
 
-## Issue 0001
+## Issue 0001: GitHub pipeline repository write permission failures
 
 ### Problem
+
+* The Jenkins pipeline fails due to a permissions issue writing to the github repo
+
+![image](https://github.com/user-attachments/assets/56eceda4-a625-4aab-99db-c9be53f23d88)
+
 ### Explanation
+
 ### Solution
+
+* you need to ensure the token you're using for github access has permissions to list and write metadata in the github repo:
+
+![image](https://github.com/user-attachments/assets/410959aa-7bb9-4dbb-b924-4b7ba9d90132)
+
 
 ## Issue 0002
 
